@@ -106,6 +106,7 @@ void* OPS_RCTBeamSectionUniMat2d();
 void* OPS_ReinforcedConcreteLayeredMembraneSection();	// M. J. Nunez - UChile
 void* OPS_LayeredMembraneSection();	// M. J. Nunez - UChile
 void* OPS_ElasticMembraneSection();	// M. J. Nunez - UChile
+void* OPS_ReinforcedConcreteLayeredShellSection(); // M. J. Nunez - UChile
 
 namespace {
     static FiberSection2d* theActiveFiberSection2d = 0;
@@ -294,6 +295,7 @@ namespace {
 	functionMap.insert(std::make_pair("LayeredMembraneSection", &OPS_LayeredMembraneSection));
 	functionMap.insert(std::make_pair("LMS", &OPS_LayeredMembraneSection));
 	functionMap.insert(std::make_pair("ElasticMembraneSection", &OPS_ElasticMembraneSection));
+	functionMap.insert(std::make_pair("ReinforcedConcreteLayeredShellSection", &OPS_ReinforcedConcreteLayeredShellSection));
 
 	return 0;
     }
